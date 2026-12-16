@@ -1731,7 +1731,6 @@ vaultify.cloud
 filelattice.cfd
 filecaddy.cfd
 wpad.example.com
-appcloner.app
 # malic
 engine.fyber.com
 coin-hive.com
