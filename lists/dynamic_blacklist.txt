@@ -1694,6 +1694,7 @@ static.doubleclick.net
 mediavisor.doubleclick.net
 ads.youtube.com
 redirector.gvt1.com
+redirector.gvt1-cn.com
 googleadapis.l.google.com
 ssl-google-analytics.l.google.com
 www-google-analytics.l.google.com
